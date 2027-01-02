@@ -1,6 +1,7 @@
 # ESP-IDF build and generated files
 build/
 managed_components/
+sdkconfig
 
 # Python
 __pycache__/

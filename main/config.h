@@ -16,3 +16,20 @@
 
 #define ESPNOW_WIFI_CHANNEL 1
 
+#define HSCD_ADDR        0x0C
+#define HSCD_ID          0x49
+#define HSCD_WHO_AM_I    0x0F
+#define HSCD_X_LSB       0x10
+
+
+
+
+
+#define QMC_ADDR         0x2C
+#define QMC_CHIP_ID      0x00
+#define QMC_WHO_AM_I     0x80
+#define QMC_X_LSB        0x01
+
+
+
+
